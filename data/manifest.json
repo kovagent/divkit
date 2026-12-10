@@ -7,14 +7,14 @@
   "dividends-2014.parquet": "sha256:7f095b4ca086f3a8a433365dc6ecf87d03a04b624504acacd484392f5b10ba45",
   "dividends-2015.parquet": "sha256:0cf36d9da56bc9080884252689ac4e7e35ef64f40bd08ca57acb8a5e3e9c7b9e",
   "dividends-2016.parquet": "sha256:c8d5764ef381bd49b27903d254d5293106d719cf24df1b43d2b2b83911f77811",
-  "dividends-2017.parquet": "sha256:954a21d9adb7850381ded5abee5a5d6c76fda8f5e23c01186427eda829b8a99b",
-  "dividends-2018.parquet": "sha256:9d5784dd3b4d6e312aad6f3cd3a92ca3fed0fd369d06b92099c3fe5aa1de7157",
-  "dividends-2019.parquet": "sha256:aeea80e053a01367053541ec479bb559169ddf40b2f62be0f2c255d296fe3ef2",
-  "dividends-2020.parquet": "sha256:9f11ed397f1737c1af507e8ece93c4199f2eb7e96298bb3cfd47727d80c1aa94",
-  "dividends-2021.parquet": "sha256:0fa2b69ca7f68c44f4220491f7919b407e980fb490d01746ec34dfd9de64b5f8",
+  "dividends-2017.parquet": "sha256:997be1cb4a9ef0d62b5403a43a4fb0f213c673b9aa51e80d2020d86fc16537bd",
+  "dividends-2018.parquet": "sha256:8a3d17f36e40422bde4cd1940ef6e9c21ba71a40014f7301859ede41146a99f5",
+  "dividends-2019.parquet": "sha256:51aa636eb0aafc21e223df67433cd0f58b6cd72be23161f1de32528f7567006f",
+  "dividends-2020.parquet": "sha256:dfdf75593f21ffc0f2ffca85acac4164428d0849253cf96fe5c531f612440327",
+  "dividends-2021.parquet": "sha256:2301629a13df30c32f2bc2b498a851e6abff3d04aef91c7eeae194c60376938f",
   "dividends-2022.parquet": "sha256:56a7de3424d4e96921a36b9eb468a1f04dfc3aa40ec50198d061449a6c2a0b6a",
   "dividends-2023.parquet": "sha256:d7caf1b140db2615857de4b5cdcf708f1b2ad085e817dc536151862e1cef4d80",
   "dividends-2024.parquet": "sha256:a48434865ca1dd1e88c9e7acaf7caa49776826f0eae076f590196c7dfa15bcde",
   "dividends-2025.parquet": "sha256:913ee81800bd5fe12c2f8647dd7793e5f2e35eab96a17c39688acb0ec3a8ec6d",
-  "dividends-2026.parquet": "sha256:2f9e767e7c9de8d6acc7f2b65fd284a7fa3f6046e36d8ebedb19fb64e5ce5cbe"
+  "dividends-2026.parquet": "sha256:e9df98bb5cc7ca8903e04a0347c1993faf14f6928ed2780c980f318556d6e0bb"
 }
